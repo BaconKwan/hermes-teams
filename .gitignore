@@ -1,0 +1,56 @@
+# ============================================================================
+# Hermes Teams · .gitignore
+# 仅追踪团队设定（teams/）与设计文档（docs/）
+# 排除本地运行时状态、IDE 配置、系统垃圾
+# ============================================================================
+
+# === OMC / Spec-Workflow 本地状态（与团队设定无关，不入版本库）===
+.omc/
+.spec-workflow/
+
+# === Claude Code 本地会话状态 ===
+.claude/
+**/.claude-mem/
+
+# === macOS / Windows 系统垃圾 ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === 编辑器 / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# === 临时与缓存 ===
+*.log
+*.tmp
+*.bak
+*.cache
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# === 环境变量与密钥（合规：零长期密钥落地）===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*_credentials.json
+
+# === Hermes 运行时状态（如未来落地，需与团队设定隔离）===
+~/.hermes-atlas/
+~/.hermes-lyra/
+~/.hermes-tycho/
+~/.hermes-lily/
+.hermes-*/state/
+.hermes-*/logs/
+.hermes-*/cache/
